@@ -13,6 +13,7 @@ The repository contains everything needed to reproduce every figure and table: t
 | `scripts/` | Experiment launchers (`run_*.sh`) and analysis scripts |
 | `tests/` | Unit tests (techniques validated against OpenCV/PIL/SciPy, quantifier, thresholds) |
 | `docs/resultados/pub/` | Aggregated per-condition tables behind the paper's numbers |
+| `docs/resultados/ijcnn_treino/`, `docs/resultados/extra/` | Aggregated results of the modern-training and extra-metric experiments |
 
 Key scripts:
 
@@ -28,6 +29,8 @@ Key scripts:
 | `scripts/artigo_validade_ecologica.py` | Technique at the original resolution |
 | `scripts/artigo_sondas_perfil.py` | Independent probes of the vulnerability profiles |
 | `scripts/artigo_figuras_en.py`, `scripts/artigo_figuras_coluna.py` | Paper figures |
+| `scripts/ijcnn_treino_moderno.py` | Modern training (RandAugment, AugMix, V2 recipe, CLIP, DINOv2): damage, per-network SRI, weight transfer |
+| `scripts/extra_medidas_extras.py`, `scripts/extra_analise.py` | DISTS / VIF / MS-SSIM comparison, phase vs. amplitude split of the coherence, band-boundary robustness |
 
 (`IRE` is the Portuguese acronym of SRI.)
 
